@@ -1,0 +1,12 @@
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.local
+*.log
+__pycache__/
+*.pyc
+.DS_Store
